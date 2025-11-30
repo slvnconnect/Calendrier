@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+}
+
+.app{
+    height: 100vh;
+    background: linear-gradient(45deg , rgb(48, 4, 4) , rgb(7, 14, 114));
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 400px;
+    justify-content: center;
+    display: flex;
+    height: 250px;
+    border-radius: 20px;
+}
+
+.container div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.first{
+    width: 55%;
+    color: black;
+    background-color: white;
+}
+
+.second{
+    width: 45%;
+    background-color: #f4351e;
+}
+
+.date{
+    font-size: 6.3rem;
+}
+
+.jour , .mois , .année{
+    font-size: 1.5rem;
+}
